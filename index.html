@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyCast | Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="main-container">
+        <h1>SkyCast</h1>
+
+        <div class="search-box">
+            <input type="text" id="city-input" placeholder="Enter city name...">
+            <button id="search-btn">Search</button>
+        </div>
+
+        <div id="weather-display" class="hidden">
+            <div class="current-weather">
+                <h2 id="city-name">City Name</h2>
+                <div class="weather-info">
+                    <img id="weather-icon" src="" alt="Weather Icon">
+                    <div class="temp-display">
+                        <span id="temp">--</span>°C
+                    </div>
+                </div>
+                <p id="description">Conditions</p>
+                <div class="details">
+                    <span>Humidity: <b id="humidity">--</b>%</span>
+                    <span>Wind: <b id="wind">--</b> km/h</span>
+                </div>
+            </div>
+
+            <div id="forecast-container">
+                </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
